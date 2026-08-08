@@ -223,7 +223,7 @@ Through this project, I practiced:
 ## 📂 Project Structure
 
 ```text
-Bank-Loan-Report-/
+Bank-Loan-Report
 │
 ├── Dashboard.xlsx
 ├── Summary-Dashboard.png
