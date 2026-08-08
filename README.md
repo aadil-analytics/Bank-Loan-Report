@@ -15,7 +15,7 @@ This project contains **two interactive dashboards**:
 
 The Summary Dashboard provides a high-level view of the bank's loan portfolio and focuses on overall performance and loan quality.
 
-![Bank Loan Summary Dashboard](SummaryDashboard.png)
+![Bank Loan Summary Dashboard](Summary-Dashboard.png)
 
 ### 2. Overview Dashboard
 
@@ -223,9 +223,9 @@ Through this project, I practiced:
 ## 📂 Project Structure
 
 ```text
-Bank-Loan-Excel-Dashboard/
+Bank-Loan-Report-/
 │
-├── Bank_Loan_Dashboard.xlsx
+├── Dashboard.xlsx
 ├── Summary-Dashboard.png
 ├── Overview-Dashboard.png
 └── README.md
