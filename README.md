@@ -15,13 +15,13 @@ This project contains **two interactive dashboards**:
 
 The Summary Dashboard provides a high-level view of the bank's loan portfolio and focuses on overall performance and loan quality.
 
-![Bank Loan Summary Dashboard](Summary-Dashboard.png)
+![Bank Loan Summary Dashboard](dashboard/Summary-Dashboard.png)
 
 ### 2. Overview Dashboard
 
 The Overview Dashboard provides a detailed breakdown of loan applications across different dimensions.
 
-![Bank Loan Overview Dashboard](Overview-Dashboard.png)
+![Bank Loan Overview Dashboard](dashboard/Overview-Dashboard.png)
 
 ---
 
